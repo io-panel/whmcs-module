@@ -1,0 +1,34 @@
+{
+    "schema": "1.0",
+    "type": "whmcs-servers",
+    "name": "iopanel",
+    "license": "MIT",
+    "category": "provisioning",
+    "description": {
+        "name": "ioPanel",
+        "tagline": "Automated hosting account provisioning, SSO, usage sync, and client self-service for ioPanel.",
+        "long": "Official WHMCS provisioning module for ioPanel (v2.0+). Supports scoped Admin API tokens (iop_adm_*), full account lifecycle automation, live package loading, disk and bandwidth usage synchronization, WHMCS Server Sync/Import, dedicated IPv4/IPv6 management, one-click Single Sign-On for ioPanel, Roundcube Webmail, and phpMyAdmin, plus an interactive Client Area dashboard.",
+        "features": [
+            "Scoped Admin API token authentication (works with 2FA enabled)",
+            "Full lifecycle automation: create, suspend, unsuspend, terminate, password, and package upgrades",
+            "Live ioPanel package loader in WHMCS Product Module Settings",
+            "Automated disk and bandwidth usage synchronization via WHMCS cron",
+            "WHMCS Server Sync and Account Import via ListAccounts",
+            "One-click SSO for ioPanel User Panel, Roundcube Webmail, and phpMyAdmin",
+            "Client Area live quotas, AutoSSL trigger, full backup trigger, and quick email creation"
+        ]
+    },
+    "logo": {
+        "filename": "logo.svg"
+    },
+    "support": {
+        "homepage": "https://iopanel.io",
+        "docs_url": "https://iopanel.io/docs/integrations/whmcs-module"
+    },
+    "authors": [
+        {
+            "name": "ioPanel",
+            "homepage": "https://iopanel.io"
+        }
+    ]
+}
